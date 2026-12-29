@@ -1,1 +1,1 @@
-{"kod": 11, "nazwa": "5.8", "rozmiar": 25447931, "sha256": "791bd7c0a65b567d44a3db0c099d4e6a4b7eff6e286b32226820e539d4ab1ca4", "zmiany": "Dowolny przycisk pilota kończy filmy, małe okładki nie są już rozciągane, a zaznaczona ikona ma szklany połysk."}
+{"kod": 12, "nazwa": "5.9", "rozmiar": 25451331, "sha256": "384da9499f7ac6ba8d69039362cf6c77471964aa5a3d2ffacfa8fb9a6b902281", "zmiany": "Dok, zegar i centrum sterowania są teraz ze szkła jak w iOS 26. Grafiki z aplikacji wypełniają cały ekran w pełnej rozdzielczości. Z ikon znika ruchomy połysk."}
