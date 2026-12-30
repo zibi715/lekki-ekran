@@ -6,7 +6,7 @@ telewizor pobiera stąd aktualizacje. `wersja.json` opisuje najnowszą wersję i
 Każda wersja ma ten sam podpis. Odcisk certyfikatu (SHA-256):
 `561297f5477b5f30fca1869ce4aa6c907a82ad0a795aaa27800710f040585cd7`
 
-Pogoda: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Teksty w karaoke: [LRCLIB](https://lrclib.net). Czcionka: Inter (SIL OFL 1.1, treść licencji w aplikacji).
+Pogoda: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Teksty w karaoke i tytuły na zmyłki w grze: [LRCLIB](https://lrclib.net). Czcionka: Inter (SIL OFL 1.1, treść licencji w aplikacji).
 
 ## Zdjęcia
 
