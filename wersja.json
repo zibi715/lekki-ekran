@@ -1,1 +1,1 @@
-{"kod": 16, "nazwa": "6.3", "rozmiar": 25463139, "sha256": "dd20e0f3ea47f2c053d3fa55de5e96b2200dd158a0ae87121fedf6694666404d", "zmiany": "Podświetlenie w ruchu zamienia się w kroplę szkła, jak pasek w iOS 26: przepływa nad ikonami, powiększa je i zawija obraz przy brzegu, a dok pod nią się rozświetla."}
+{"kod": 17, "nazwa": "6.4", "rozmiar": 25463875, "sha256": "5ba675cee83cdb751afa96d8a9a1591027731e0967386abafd2a9417351ce444", "zmiany": "Ramka zaznaczenia to teraz ta sama kropla szkła, która płynie między ikonami: u celu kurczy się i obejmuje ikonę, łapiąc jej kolor."}
