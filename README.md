@@ -10,6 +10,9 @@ Pogoda: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Teksty w karaoke i tyt
 
 Głos prowadzącego teleturniej jest syntetyczny, wygenerowany modelem [Supertonic 3](https://github.com/supertone-inc/supertonic) (OpenRAIL-M).
 
+Muzyka w teleturnieju jest własna, a gra ją bank brzmień MuseScore General (licencja MIT). Brawa, śmiech i efekty to nagrania CC0
+ze zbioru [FSD50K](https://zenodo.org/records/4060432) (autorzy z [Freesound](https://freesound.org)).
+
 ## Zdjęcia
 
 Wszystkie przycięte do 3840×2160. Pobrane ze zbiorów
