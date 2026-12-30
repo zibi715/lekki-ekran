@@ -1,1 +1,1 @@
-{"kod": 17, "nazwa": "6.4", "rozmiar": 25463875, "sha256": "5ba675cee83cdb751afa96d8a9a1591027731e0967386abafd2a9417351ce444", "zmiany": "Ramka zaznaczenia to teraz ta sama kropla szkła, która płynie między ikonami: u celu kurczy się i obejmuje ikonę, łapiąc jej kolor."}
+{"kod": 18, "nazwa": "6.5", "rozmiar": 25465255, "sha256": "6049bc7e19917cc41d7fe62a8dd054c91c85220c42b6e7ca2c058766fb38b4d6", "zmiany": "Podświetlenie płynie teraz jak prawdziwa kropla: przód wyrywa się pierwszy, ogon go dogania, a u celu szkło chwilę faluje."}
