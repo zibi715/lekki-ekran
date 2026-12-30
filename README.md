@@ -8,6 +8,8 @@ Każda wersja ma ten sam podpis. Odcisk certyfikatu (SHA-256):
 
 Pogoda: [Open-Meteo](https://open-meteo.com) (CC BY 4.0). Teksty w karaoke i tytuły na zmyłki w grze: [LRCLIB](https://lrclib.net). Czcionka: Inter (SIL OFL 1.1, treść licencji w aplikacji).
 
+Głos prowadzącego teleturniej jest syntetyczny, wygenerowany modelem [Supertonic 3](https://github.com/supertone-inc/supertonic) (OpenRAIL-M).
+
 ## Zdjęcia
 
 Wszystkie przycięte do 3840×2160. Pobrane ze zbiorów
