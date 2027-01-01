@@ -15,7 +15,7 @@ Muzyka w grach jest własna, a gra ją bank brzmień MuseScore General (licencja
 ze zbioru [FSD50K](https://zenodo.org/records/4060432) (autorzy z [Freesound](https://freesound.org)).
 
 Piosenki w grze „Zgadnij piosenkę” to krótkie kawałki tego, co właśnie leci w publicznych stacjach internetowych: [RMF ON](https://www.rmfon.pl), kanałach Eski
-i [181.FM](https://www.181.fm). Aplikacja słucha ich tak jak radio internetowe i niczego nie zapisuje; projekt nie jest z nimi związany. Informacje o wykonawcach
+i [181.FM](https://www.181.fm). Aplikacja słucha ich tak jak radio internetowe i niczego nie zapisuje; rytm, do którego tańczą postacie, liczy sama na telewizorze; projekt nie jest z nimi związany. Informacje o wykonawcach
 i płytach: [MusicBrainz](https://musicbrainz.org), okładki: [Cover Art Archive](https://coverartarchive.org).
 
 Ceny w grze „Ile to kosztuje?” to średnie ceny GUS oraz publiczne cenniki sklepów z grudnia 2026. Przy dokładnych kwotach gra pokazuje, skąd są.
